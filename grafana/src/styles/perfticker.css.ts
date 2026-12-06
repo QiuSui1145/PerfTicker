@@ -250,7 +250,7 @@ export const PERFTICKER_CSS = `
   flex: 1 1 auto;
   min-height: 0;
   display: grid;
-  grid-template-columns: 256px minmax(0, 1fr) 300px;
+  grid-template-columns: 276px minmax(0, 1fr) 300px;
   gap: 6px;
 }
 .pt-panel {
@@ -297,7 +297,7 @@ export const PERFTICKER_CSS = `
 }
 .pt-wrow {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 36px 52px 58px;
+  grid-template-columns: minmax(0, 1fr) 30px 48px 54px;
   align-items: center;
   gap: 3px;
   padding: 4px 6px;
@@ -310,7 +310,7 @@ export const PERFTICKER_CSS = `
 .pt-wrow.sel { background: var(--row-sel); box-shadow: 2px 0 0 var(--gold) inset; }
 .pt-wrow .n { font-size: 11.5px; color: var(--txt); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .pt-wrow .n small { color: var(--fade); font-family: var(--mono); font-size: 9.5px; margin-right: 4px; }
-.pt-wrow .sp { width: 36px; height: 15px; display: block; }
+.pt-wrow .sp { width: 30px; height: 15px; display: block; }
 .pt-wrow .p { font: 11.5px var(--mono); color: var(--txt-hi); text-align: right; white-space: nowrap; }
 .pt-wrow .c { font: 9.5px var(--mono); text-align: right; white-space: nowrap; overflow: hidden; }
 

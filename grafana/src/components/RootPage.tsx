@@ -361,7 +361,7 @@ export const RootPage: React.FC<AppRootProps<PluginJsonData>> = ({ meta }) => {
       }
 
       // Backfill last 45m for sparklines & initial candles in one batched range call
-      const allToBackfill = discovered.slice(0, 32);
+      const allToBackfill = discovered.slice(0, 48);
       if (allToBackfill.length > 0) {
         const toMs = Date.now();
         const fromMs = toMs - 45 * 60 * 1000;
