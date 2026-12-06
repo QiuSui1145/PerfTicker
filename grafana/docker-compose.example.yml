@@ -1,0 +1,11 @@
+services:
+  grafana:
+    image: grafana/grafana:latest
+    ports:
+      - "3000:3000"
+    environment:
+      # 允许加载未签名社区插件（必须包含本插件 ID）
+      GF_PLUGINS_ALLOW_LOADING_UNSIGNED_PLUGINS: "qiusui-perfticker-app"
+    volumes:
+      # 先在 grafana/ 下执行 npm run build 生成 dist/
+      - ./dist:/var/lib/grafana/plugins/qiusui-perfticker-app:ro

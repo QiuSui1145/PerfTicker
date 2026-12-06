@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="ptBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e2464a"/>
+      <stop offset="100%" stop-color="#8f1f28"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#ptBg)"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="#ffd98a" stroke-opacity="0.35" stroke-width="1.5"/>
+  <text x="32" y="41" font-size="27" font-weight="700" font-family="ui-monospace, Consolas, monospace" fill="#ffd98a" text-anchor="middle" letter-spacing="-1">PT</text>
+</svg>
