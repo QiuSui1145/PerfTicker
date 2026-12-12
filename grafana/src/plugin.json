@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/grafana/grafana/main/docs/sources/developers/plugins/plugin.json.schema.json",
+  "type": "app",
+  "name": "PerfTicker 性能行情终端",
+  "id": "qiusui-perfticker-app",
+  "info": {
+    "description": "把 Grafana 变成 A 股行情终端：支持 Prometheus 自动发现（Node/OPNsense/Telegraf/GPU/Blackbox/自定义指标）、现有看板一键上市、实时 OHLC K 线与 MA 均线、主力动向、逐笔告警与算力营收中心。",
+    "author": {
+      "name": "QiuSui_Studio / PerfTicker Contributors",
+      "url": "https://github.com/QiuSui1145/PerfTicker"
+    },
+    "keywords": ["monitoring", "stock", "kline", "candlestick", "prometheus", "perfticker"],
+    "logos": {
+      "small": "img/logo.svg",
+      "large": "img/logo.svg"
+    },
+    "links": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/QiuSui1145/PerfTicker"
+      }
+    ],
+    "version": "%VERSION%",
+    "updated": "%TODAY%"
+  },
+  "dependencies": {
+    "grafanaDependency": ">=10.0.0",
+    "plugins": []
+  },
+  "includes": [
+    {
+      "type": "page",
+      "name": "行情终端",
+      "path": "/a/qiusui-perfticker-app",
+      "role": "Viewer",
+      "addToNav": true,
+      "defaultNav": true
+    },
+    {
+      "type": "page",
+      "name": "插件配置",
+      "path": "/plugins/qiusui-perfticker-app",
+      "role": "Admin",
+      "addToNav": false
+    }
+  ]
+}

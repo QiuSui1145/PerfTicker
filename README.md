@@ -7,6 +7,8 @@
 > 作者 **QiuSui** · 组织 **QiuSui_Studio** · 开源协议 **GPL-3.0**
 
 > **Linux / Web 版**：见 [`linux/`](linux/) —— 无头 Linux 服务器跑一个采样服务，浏览器打开就是同一套行情终端（原 Windows 版不受影响）。
+>
+> **Grafana 插件版**：见 [`grafana/`](grafana/) —— 作为 Grafana App 插件接入 Prometheus 数据源，保留 K 线/自选/跑马灯/看板一键上市（支持 Grafana 10-13+）。
 
 ![界面预览](screenshot.png)
 
